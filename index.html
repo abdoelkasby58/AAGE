@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pro Carousel</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/animate.css" />
+    <link
+      rel="stylesheet" 
+      href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+    />
+  </head>
+  <body>
+     <button id="up"><i class="fa-solid fa-arrow-up" style="color: #ffffff;"></i></button> 
+    <!-- home -->
+
+    <div class="funture" style="user-select: none;">
+      <nav class="navbar navbar-expand-lg" data-bs-theme="dark">
+        <div class="container-fluid">
+          <!-- Logo -->
+          <a
+            class="navbar-brand wow fadeIn"
+            data-wow-duration="1s"
+            data-wow-delay="0.1s"
+            href="#"
+          >
+            <img
+              src="uploads/5920256021606026547-removebg-preview.png"
+              style="width: 75px; height: 75px"
+              alt="logo"
+            />
+          </a>
+
+          <!-- زر القائمة للموبايل -->
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+            id="icon"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <!-- الروابط -->
+          <div
+            class="collapse navbar-collapse justify-content-end"
+            id="navbarNav"
+          >
+            <ul
+              class="navbar-nav wow fadeIn"
+              data-wow-duration="1s"
+              data-wow-delay="0.1s"
+            >
+              <li class="nav-item">
+                <a class="nav-link text-white" href="#project">Project</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-white" href="#about">About Us</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-white" href="#test">Testimonials</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-white" href="#contact">Contact</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+      <div class="textheader">
+        <h1
+          class="wow fadeInLeftBig text-capitalize"
+          data-wow-duration="1s"
+          data-wow-delay="0.1s"
+        >
+          we believe that great design <br />
+          sapeaks in simplicity
+        </h1>
+        <p
+          class="wow fadeInLeftBig"
+          data-wow-duration="1.5s"
+          data-wow-delay="0.2s"
+        >
+          Our studio specialize in modern, minimalist interiors that <br />
+          elevate everyday living with a focus on clean lines
+        </p>
+      </div>
+    </div>
+    <div  class="Project text-center d-grid p-35" id="project" style="width: 100%; height: 80vh; user-select: none;">
+      <div class="div">
+        <h3 class="text-warning text-uppercase fs-6 text">
+          the best for your home
+        </h3>
+        <h1 class="text-black text-capitalize fs-3 text">
+          refined asethetic and comfort
+        </h1>
+      </div>
+      <div class="cards d-flex justify-content-around align-items-start">
+        <card class="wow fadeIn" data-wow-duration="1.2s" data-wow-delay="0.1s">
+          <h1>functionality</h1>
+          <p>
+            create a good interior design is not just <br />
+            about how a space looks, it,s about how <br />
+            it works and properly function
+          </p>
+          <button class="read-btn">
+            Read more <i class="bi bi-arrow-right fs-5" width="20px"></i>
+          </button>
+        </card>
+        <card class="wow fadeIn" data-wow-duration="1.4s" data-wow-delay="0.2s">
+          <h1>balance and harmony</h1>
+          <p>
+            interior design should create a sense of<br />
+            visual balance and harmony, which<br />
+            means considering the proportion. 
+          </p>
+          <button class="read-btn">
+            Read more <i class="bi bi-arrow-right fs-5" width="20px"></i>
+          </button>
+        </card>
+        <card class="wow fadeIn" data-wow-duration="1.6s" data-wow-delay="0.3s">
+          <h1>lighting</h1>
+          <p>
+            lighting is essential to mood and the<br />
+            overall atmosphere of a room.Natural <br />
+           light should be maximized always. 
+          </p>
+          <button class="read-btn">
+            Read more <i class="bi bi-arrow-right fs-5" width="20px"></i>
+          </button>
+        </card>
+      </div>
+    </div>
+    <!-- Carousel -->
+    <div class="overflow" style="user-select: none;">
+
+       <div class="text-clients text-center my-4">
+    <h3 class=" text-uppercase text-warning fs-6 wow fadeIn" data-wow-duration="1.2s" data-wow-delay="0.1s">our work</h3>
+    <h1 class="text-capitalize fs-2 wow fadeIn" data-wow-duration="1.4s" data-wow-delay="0.2s">we are proud of our projects</h1>
+    
+  </div>
+      <!-- الروابط -->
+      <div class="links">
+        <a href="#" data-slide="0" class="active">living room</a>
+        <a href="#" data-slide="1">kitchen</a>
+        <a href="#" data-slide="2">bedroom</a>
+        <a href="#" data-slide="3">home office</a>
+      </div>
+      <div class="carousel">
+        <div class="slides">
+          <!-- 12 صورة = 4 سلايدات × كل سلايد 3 صور -->
+          <div class="slide">
+            <img src="uploads/livingroom1.png" alt="livingroom" />
+          </div>
+          <div class="slide">
+            <img src="uploads/livingroom2.png" alt="livingroom" />
+          </div>
+          <div class="slide">
+            <img src="uploads/livingroom3.png" alt="livingroom" />
+          </div>
+          <div class="slide">
+            <img
+              src="uploads/kitchen1.png"
+              alt="kitchen"
+            />
+          </div>
+          <div class="slide">
+            <img src="uploads/kitchen2.png" alt="kitchen" />
+          </div>
+          <div class="slide">
+            <img
+              src="uploads/kitchen3.png"
+              alt="kitchen"
+            />
+          </div>
+          <div class="slide">
+            <img
+              src="uploads/bedroom1.png"
+              alt="bedroom"
+            />
+          </div>
+          <div class="slide">
+            <img
+              src="uploads/bedroom2.png"
+              alt="bedroom"
+            />
+          </div>
+          <div class="slide">
+            <img
+              src="uploads/bedroom3.png"
+              alt="bedroom"
+            />
+          </div>
+          <div class="slide">
+            <img
+              src="uploads/homeoffice1.png"
+              alt="homeoffice"
+            />
+          </div>
+          <div class="slide">
+            <img
+              src="uploads/homeoffice2.png"
+              alt="homeoffice"
+            />
+          </div>
+          <div class="slide">
+            <img
+              src="uploads/homeoffice3.png"
+              alt="homeoffice"
+            />
+          </div>
+          <!-- أزرار -->
+        </div>
+        <button type="button" class="prev">
+          <i class="bi bi-chevron-left"></i>
+        </button>
+        <button type="button" class="next">
+          <i class="bi bi-chevron-right"></i>
+        </button>
+      </div>
+    </div>
+
+ <!-- ABOUTUS -->
+<header class="aboutus-partners" id="about" style="user-select: none;">
+   <section class="aboutus mx-5" style="position: relative; top: 20vh;">
+    <div class="containar px-3 py-5">
+      <div class="aboutus row m-3">
+<div class="imgabouut col-md-6 position-relative ">
+  <img src="uploads/graysofa.png" class="w-100" alt="" >
+  <img src="uploads/graysmall.png" class="imgsmall" alt="" >
+</div>
+<div class="Paboutus col-md-5 mx-3">
+   <h1 class="  text-uppercase fs-6 text-warning mt-5 wow fadeIn" data-wow-duration="1.2s" data-wow-delay="0.1s">about us</h1>
+          <h3 class="mb-4 fw-medium text-black text-capitalize mt-3 wow fadeIn" data-wow-duration="1.4s" data-wow-delay="0.2s">
+            We design spaces where <br />
+          simplicity meets sophistication
+          </h3>
+          <p class=" mb-4 fs-6 wow fadeIn" data-wow-duration="1.6s" data-wow-delay="0.3s">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur
+            voluptatum cum perferendis ipsum esse enim ducimus sit quia error
+            dolore, cumque eius exercitationem consequatur odit quibusdam nam in
+            voluptatem? Ut deleniti dignissimos esse maiores iste libero, fugit
+            pariatur harum molestias, voluptates blanditiis, minima perferendis
+            nemo enim. Corrupti qui temporibus necessitatibus doloremque, esse
+            quis dolores mollitia omnis nam perferendis minima error, quisquam
+            tempore. At quaerat molestias perspiciatis vero consequatur, quasi
+            debitis.
+          </p>
+          <button class="btn-parents">
+            Contact Us <i class="bi bi-arrow-right fs-5 wow fadeIn" data-wow-duration="1.6s" data-wow-delay="0.3s" width="20px"></i>
+          </button>
+        </div>
+</div>
+      </div>
+    </div>
+   </section>
+    <section class="Partners  my-5 mx-5" style="position: relative; top: 23vh;">
+    <div class="containar px-3 py-3">
+      <div class="row m-3">
+        <div class="col-md-6">
+   <h1 class="text-uppercase fs-6 text-warning mt-5  wow fadeIn" data-wow-duration="1.2s" data-wow-delay="0.1s">partners</h1>
+          <h3 class="mb-4 fw-medium text-black text-capitalize mt-3 wow fadeIn" data-wow-duration="1.4s" data-wow-delay="0.2s">
+          exceptional design is built <br>
+          on strong partnerships 
+            </h3>
+          <p class=" mb-4 fs-6 wow fadeIn" data-wow-duration="1.6s" data-wow-delay="0.3s">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur
+            voluptatum cum perferendis ipsum esse enim ducimus sit quia error
+            dolore, cumque eius exercitationem consequatur odit quibusdam nam in
+            voluptatem? Ut deleniti dignissimos esse maiores iste libero, fugit
+            pariatur harum molestias, voluptates blanditiis, minima perferendis
+            nemo enim. Corrupti qui temporibus necessitatibus doloremque, esse
+            quis dolores mollitia omnis nam perferendis minima error, quisquam
+            tempore. At quaerat molestias perspiciatis vero consequatur, quasi
+            debitis.
+          </p>
+          <button class="btn-parents wow fadeIn" data-wow-duration="1.6s" data-wow-delay="0.3s">
+            Contact Us <i class="bi bi-arrow-right fs-5" width="20px"></i>
+          </button>
+        </div>
+<div class="imgpartners col-md-6 position-relative">
+  <img src="uploads/blankpicture.png" class="imgbig2" alt="" >
+  <img src="uploads/blankpicturesmall.png" class="imgsmall2" alt="" >
+</div>
+
+</div>
+      </div>
+    </div>
+   </section>
+</header>
+<!-- Clients -->
+ <header class="name-cilents " id="test">
+  <div class="text-clients text-center  " style="position: relative; top:8vh;">
+    <h3 class="header text-uppercase text-warning fs-6  wow fadeIn" data-wow-duration="1.2s" data-wow-delay="0.1s">Testimonials</h3>
+    <h1 class="header text-capitalize fs-2 wow fadeIn" data-wow-duration="1.4s" data-wow-delay="0.2s">hear from our clients</h1>
+    <p class="fs-7 wow fadeIn" data-wow-duration="1.6s" data-wow-delay="0.3s">Thanks your for trusting us to bring your vision to life. it's an honor to design<br> 
+      spaces that become part of your story.</p>
+  </div>
+ <div class="clients-container">
+      <!-- زر السابق -->
+      <button class="client-prev ">⟨</button>
+
+      <div class="clients-window">
+        <div class="clients-slider">
+          <div class="client-card">
+            <img src="uploads/cilent1.png" alt="Client 1" />
+            <h1 class="wow fadeIn" data-wow-duration="1.2s" data-wow-delay="0.1s">Sofia Petrova</h1>
+            <p class="wow fadeIn" data-wow-duration="1.4s" data-wow-delay="0.2s">
+              I am impressed with the professionalism and care provided. Every
+              detail was thoughtfully addressed, ensuring that the entire
+              journey was comfortable, enjoyable, and extremely rewarding for me
+            </p>
+          </div>
+          <div class="client-card">
+            <img src="uploads/cilent2.png" alt="Client 2" />
+            <h1 class="wow fadeIn" data-wow-duration="1.2s" data-wow-delay="0.1s">Alessandro Rossi</h1>
+            <p class="wow fadeIn" data-wow-duration="1.4s" data-wow-delay="0.2s">
+              The project was executed with remarkable precision and creativity.
+              Every expectation was exceeded, and the team’s communication,
+              professionalism, and dedication made the experience truly
+              enjoyable and successful.
+            </p>
+          </div>
+          <div class="client-card">
+            <img src="uploads/cilent3.png" alt="Client 3" />
+            <h1 class="wow fadeIn" data-wow-duration="1.2s" data-wow-delay="0.1s">Isabella Moretti</h1>
+            <p class="wow fadeIn" data-wow-duration="1.4s" data-wow-delay="0.2s">
+              The quality of service was simply excellent. Their friendly
+              approach, combined with exceptional skills and clear
+              communication, made me confident and completely satisfied with the
+              entire project.
+            </p>
+          </div>
+          <div class="client-card">
+            <img src="uploads/cilent4.png" alt="Client 4" />
+            <h1 class="wow fadeIn" data-wow-duration="1.2s" data-wow-delay="0.1s">Anna Novak</h1>
+            <p class="wow fadeIn" data-wow-duration="1.4s" data-wow-delay="0.2s">
+              From beginning to end, everything was handled perfectly. The team
+              was professional, helpful, and creative, making the whole process
+              inspiring, stress-free, and incredibly rewarding for me.
+            </p>
+          </div>
+          <div class="client-card">
+            <img src="uploads/cilent5.png" alt="Client 5" />
+            <h1 class="wow fadeIn" data-wow-duration="1.2s" data-wow-delay="0.1s">Lucas Müller</h1>
+            <p class="wow fadeIn" data-wow-duration="1.4s" data-wow-delay="0.2s">
+              "I had a fantastic experience from start to finish. The team
+              delivered everything on schedule, maintained transparency, and
+              provided exceptional support. Their reliability and creativity are
+              unmatched."
+            </p>
+          </div>
+          <div class="client-card">
+            <img src="uploads/cilent6.png" alt="Client 6" />
+            <h1 class="wow fadeIn" data-wow-duration="1.2s" data-wow-delay="0.1s">Oliver Dubois</h1>
+            <p class="wow fadeIn" data-wow-duration="1.4s" data-wow-delay="0.2s">
+              Working together was an absolute pleasure. The process was smooth,
+              the results were outstanding, and the final product reflected true
+              expertise and great attention to detail.
+            </p>
+          </div>
+            <div class="client-card">
+            <img src="uploads/cilent6.png" alt="Client 6" />
+            <h1 class="wow fadeIn" data-wow-duration="1.2s" data-wow-delay="0.1s">Oliver Dubois</h1>
+            <p class="wow fadeIn" data-wow-duration="1.4s" data-wow-delay="0.2s">
+              Working together was an absolute pleasure. The process was smooth,
+              the results were outstanding, and the final product reflected true
+              expertise and great attention to detail.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- زر التالي -->
+      <button class="client-next">⟩</button>
+    </div>
+    </header>
+    <!-- Contact -->
+     <section class="contact" id="contact">
+
+        <div class="text-contact">
+          <h3 class="header text-uppercase text-warning fs-6 wow fadeIn" data-wow-duration="1.2s" data-wow-delay="0.1s">contact</h3>
+          <h1 class="header text-capitalize fs-2 wow fadeIn" data-wow-duration="1.4s" data-wow-delay="0.2s">let us help your project</h1>
+        </div>
+         <div class="divvv">
+         <input type="text" name="text" id="" placeholder="Your name">
+         <input type="email" name="email" id="" placeholder="Your email">
+         <textarea name="" id="" cols="30" rows="10" placeholder="message"></textarea>
+         <button type="button" class="text-capitalize">send massage</button>
+        </div>
+     </section>
+     <!-- Footer -->
+     <footer class="bg-light text-dark pt-5 pb-3">
+  <div class="container">
+    <div class="row text-center text-md-start">
+      
+      <!-- العمود الأول -->
+      <div class="col-md-4 mb-4 d-flex wow fadeIn" data-wow-duration="1.2s" data-wow-delay="0.2s" style="user-select: none;">
+        <img src="uploads/5963178692106635351.jpg" 
+             alt="AGE Logo" 
+             style="width: 150px; height: 150px;" 
+             class="mb-3">
+             <div>
+        <h1 class="h4 fw-bold ">AGE Interior Design</h1>
+        <p style="font-size: 14px;">
+          Let us transform your environment into a place of intentional beauty and timeless elegance.
+        </p>
+        </div>
+      </div>
+
+      <!-- العمود الثاني -->
+      <div class="col-md-4 mb-4 wow fadeIn" data-wow-duration="1.2s" data-wow-delay="0.2s">
+        <h6 class="text-warning fw-bold ">Contact Us</h6>
+        <p class="mb-1">commercial@agedesign.com</p>
+        <p class="mb-1">+15056468016</p>
+        <p class="mb-0">4411 Austin Avenue</p>
+      </div>
+
+      <!-- العمود الثالث -->
+      <div class="col-md-4 mb-4 wow fadeIn" data-wow-duration="1.2s" data-wow-delay="0.2s">
+        <h6 class="text-warning fw-bold">Follow Us</h6>
+        <a href="https://www.facebook.com" class="d-block mb-2 text-dark text-decoration-none">
+          <i class="bi bi-facebook me-2"></i> facebook
+        </a>
+        <a href="https://www.instagram.com/" class="d-block text-dark text-decoration-none">
+          <i class="bi bi-instagram me-2"></i> Instagram
+        </a>
+      </div>
+
+    </div>
+
+    <!-- الخط الفاصل -->
+   
+    <p class="text-center mb-0 wow fadeIn" data-wow-duration="1.6s" data-wow-delay="0.6s" style="font-size: 13px;  user-select: none;">
+      © 2025 AGE Interior Design
+    </p>
+  </div>
+</footer>
+
+<!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+
+    <script src="js/script.js"></script>
+    <script src="js/all.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/wow.min.js"></script>
+    <script>
+      new WOW().init();
+    </script>
+
+    <!-- JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+  </body>
+</html>
